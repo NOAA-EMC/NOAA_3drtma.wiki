@@ -5,7 +5,7 @@ Instruction on cloning, building and running 3DRTMA.v01. This is an initial stri
 
 From WCOSS2:
 
-git clone -b feature/3DRTMA.v01 https://github.com/NOAA-EMC/NOAA_3drtma
+git clone -b feature/3DRTMAv1 https://github.com/NOAA-EMC/NOAA_3drtma
 
 cd NOAA_3drtma/workflow
 
